@@ -1,0 +1,25 @@
+/robot_news_giskard:
+  ros__parameters:
+    robot_name: "Giskard"
+    timer: 0.4
+
+/robot_news_bb8:
+  ros__parameters:
+    robot_name: "BB8"
+    timer: 0.5
+
+/robot_news_daneel:
+  ros__parameters:
+    robot_name: "Daneel"
+    timer: 0.6
+
+/robot_news_jander:
+  ros__parameters:
+    robot_name: "Jander"
+    timer: 0.7
+
+/robot_news_c3po:
+  ros__parameters:
+    robot_name: "C3PO"
+    timer: 0.8
+  
